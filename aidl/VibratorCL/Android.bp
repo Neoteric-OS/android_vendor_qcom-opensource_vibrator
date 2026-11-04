@@ -20,7 +20,10 @@ cc_library_shared {
         "libbinder_ndk",
         "liblog",
     ] + select(soong_config_variable("qti_vibrator", "libpalclient_namespace"), {
-        any @ value: ["//" + value + ":libpalclient"],
+        any @ value: [
+            "//" + value + ":libpalclient",
+            "libsoc_helper",
+        ],
         default: [],
     }),
     export_include_dirs: ["."]
