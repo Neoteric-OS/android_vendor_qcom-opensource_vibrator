@@ -22,7 +22,6 @@ cc_library_shared {
     ] + select(soong_config_variable("qti_vibrator", "libpalclient_namespace"), {
         any @ value: [
             "//" + value + ":libpalclient",
-            "libsoc_helper",
         ],
         default: [],
     }),

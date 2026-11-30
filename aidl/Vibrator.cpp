@@ -63,7 +63,7 @@ private:
 public:
     VibratorPrivate() {
 #ifdef USE_LIBPALCLIENT
-        mSupportCL = mVibratorOL.mSupportVISense && VibratorCL::isSoCSupported();
+        mSupportCL = mVibratorOL.mSupportVISense;
 #else
         mSupportCL = false;
 #endif
